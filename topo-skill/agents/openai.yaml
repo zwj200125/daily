@@ -1,0 +1,4 @@
+interface:
+  display_name: "Topo 绑定审计"
+  short_description: "核对 Topo 点位、事件、实时值并生成独立审计报告"
+  default_prompt: "使用 $audit-topo-bindings 核对这个 Topo cURL 的点位和事件，并生成独立 Markdown 报告。"
