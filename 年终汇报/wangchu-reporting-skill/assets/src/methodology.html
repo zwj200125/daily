@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>methodology</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1120px;height:700px;overflow:hidden}
+  body{
+    font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+    background:transparent;color:#1F2A44;-webkit-font-smoothing:antialiased;
+    padding:50px 64px 0;position:relative;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;background:#F7F4EC;border-radius:28px;z-index:-1;
+  }
+  .kicker{font-size:18px;letter-spacing:6px;color:#B8912E;font-weight:700}
+  h1{font-size:46px;letter-spacing:1px;margin-top:12px}
+  h1 em{font-style:normal;color:#D94F3D}
+  .rule{height:2px;background:#1F2A44;margin-top:16px}
+
+  .stage{position:relative;height:400px;margin-top:26px;display:flex;align-items:center}
+
+  .scraps{position:relative;width:430px;height:330px;flex:none}
+  .scrap{
+    position:absolute;background:#F0ECE2;border:1px dashed #C9BFAB;border-radius:10px;
+    padding:12px 16px;font-size:19px;color:#8A8272;white-space:nowrap;
+  }
+  .scrap.s1{left:2px;top:14px;transform:rotate(-4deg)}
+  .scrap.s2{left:238px;top:6px;transform:rotate(3deg)}
+  .scrap.s3{left:8px;top:112px;transform:rotate(2deg)}
+  .scrap.s4{left:246px;top:120px;transform:rotate(-3deg)}
+  .scrap.s5{left:2px;top:214px;transform:rotate(3deg)}
+  .scrap.s6{left:250px;top:222px;transform:rotate(-2deg)}
+  .scraps .cap{
+    position:absolute;left:8px;bottom:-6px;font-size:18px;color:#8C8473;letter-spacing:1px;
+  }
+
+  .conv{width:96px;flex:none;text-align:center}
+  .conv svg{display:block;margin:0 auto}
+  .conv div{margin-top:8px;font-size:17px;letter-spacing:3px;color:#B8912E;font-weight:700}
+
+  .frame{
+    flex:1;height:352px;border-radius:16px;background:#FFFDF8;
+    border:2px solid #1F2A44;padding:30px 34px;position:relative;
+    box-shadow:0 20px 44px rgba(31,42,68,.12);
+  }
+  .frame::after{
+    content:"";position:absolute;left:16px;top:16px;right:16px;bottom:16px;
+    border:1px solid #E4DBC8;border-radius:10px;pointer-events:none;
+  }
+  .ribbon{
+    position:absolute;right:-14px;top:-18px;transform:rotate(5deg);
+    background:#D94F3D;color:#fff;font-size:19px;font-weight:700;letter-spacing:3px;
+    padding:10px 20px;border-radius:8px;box-shadow:0 14px 28px rgba(217,79,61,.32);
+  }
+  .frame .lb{font-size:16px;letter-spacing:5px;color:#B8912E;font-weight:700}
+  .frame h2{font-size:34px;margin-top:12px;letter-spacing:1px;line-height:1.35}
+  .frame h2 b{color:#D94F3D}
+  .metrics{margin-top:24px;display:flex;flex-direction:column;gap:12px}
+  .m{display:flex;align-items:baseline;gap:14px;font-size:21px;color:#3B4762}
+  .m i{
+    font-style:normal;font-size:15px;letter-spacing:2px;color:#8C8473;flex:none;width:86px;
+  }
+  .m b{font-size:24px;color:#1F2A44}
+  .m.hot b{color:#D94F3D}
+
+  footer{
+    position:absolute;left:64px;right:64px;bottom:44px;
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px dashed #D8CFBA;padding-top:18px;
+  }
+  footer .q{font-size:23px;color:#6E6A60;letter-spacing:1px}
+  footer .q b{color:#1F2A44}
+  footer .badge{font-size:19px;letter-spacing:2px;color:#B23A2B;background:#FBECE8;border-radius:6px;padding:8px 14px}
+</style>
+</head>
+<body>
+  <div class="kicker">STEP 07 · 升华</div>
+  <h1>修一百个 bug，<em>不如立一套规矩</em></h1>
+  <div class="rule"></div>
+
+  <div class="stage">
+    <div class="scraps">
+      <div class="scrap s1">修 100 个 bug</div>
+      <div class="scrap s2">改 80 个接口</div>
+      <div class="scrap s3">处理 3 次线上故障</div>
+      <div class="scrap s4">加班 40 天救火</div>
+      <div class="scrap s5">写了 6 份排查文档</div>
+      <div class="scrap s6">带 2 个新人</div>
+      <div class="cap">零散现象 · 领导只记得你"好用"</div>
+    </div>
+
+    <div class="conv">
+      <svg width="86" height="40" viewBox="0 0 86 40">
+        <line x1="2" y1="20" x2="60" y2="20" stroke="#B8912E" stroke-width="4" stroke-linecap="round"/>
+        <path d="M56 6 L82 20 L56 34 Z" fill="#B8912E"/>
+      </svg>
+      <div>抽象</div>
+    </div>
+
+    <div class="frame">
+      <div class="ribbon">命名 · 复用</div>
+      <div class="lb">METHODOLOGY</div>
+      <h2>《订单全量<b>治理</b>方法论》</h2>
+      <div class="metrics">
+        <div class="m hot"><i>结果</i><b>故障率下降 40%</b></div>
+        <div class="m"><i>验证范围</i><b>已在 3 个项目跑通</b></div>
+        <div class="m"><i>明年计划</i><b>全团队推广，交付提速 30%</b></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="q">执行者按工时领钱，<b>定规则的人拿高绩效</b>。</div>
+    <div class="badge">现象解决表面 · 方法论解决本质</div>
+  </footer>
+</body>
+</html>

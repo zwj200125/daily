@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>audience</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1520px;height:760px;overflow:hidden}
+  body{
+    font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+    background:transparent;color:#1F2A44;-webkit-font-smoothing:antialiased;
+    padding:56px 90px;position:relative;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;background:#F7F4EC;border-radius:28px;z-index:-1;
+  }
+  .top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #1F2A44;padding-bottom:18px}
+  .kicker{font-size:19px;letter-spacing:6px;color:#B8912E;font-weight:700;margin-bottom:14px}
+  h1{font-size:52px;letter-spacing:2px;line-height:1.1}
+  h1 em{font-style:normal;color:#D94F3D}
+  .note{font-size:22px;color:#6E6A60;padding-bottom:6px}
+  .cards{display:flex;gap:36px;margin-top:44px}
+  .card{
+    flex:1;background:#FFFDF8;border:1px solid #E2D9C6;border-radius:18px;
+    padding:36px 40px 34px;position:relative;box-shadow:0 18px 38px rgba(31,42,68,.07);
+  }
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;border-radius:18px 0 0 18px;background:#1F2A44}
+  .card.b::before{background:#D94F3D}
+  .num{
+    position:absolute;right:34px;top:30px;font-size:64px;font-weight:700;color:#EDE6D6;letter-spacing:-2px;
+  }
+  h2{font-size:40px;letter-spacing:1px}
+  .who{margin-top:10px;font-size:22px;color:#6E6A60}
+  .label{margin-top:26px;font-size:17px;letter-spacing:5px;color:#B8912E;font-weight:700}
+  .chips{display:flex;gap:12px;margin-top:12px}
+  .chips span{
+    font-size:24px;font-weight:700;padding:8px 20px;border-radius:8px;
+    background:#EFF1F6;color:#1F2A44;
+  }
+  .card.b .chips span{background:#FBECE8;color:#B23A2B}
+  ul{margin-top:12px;list-style:none}
+  ul li{
+    font-size:24px;line-height:1.5;color:#33415C;padding-left:26px;position:relative;margin-top:10px;
+  }
+  ul li::before{
+    content:"";position:absolute;left:4px;top:14px;width:8px;height:8px;border-radius:50%;background:#1F2A44;
+  }
+  .card.b ul li::before{background:#D94F3D}
+  footer{margin-top:34px;text-align:center;font-size:24px;color:#6E6A60;letter-spacing:1px}
+  footer b{color:#1F2A44}
+</style>
+</head>
+<body>
+  <div class="top">
+    <div>
+      <div class="kicker">STEP 03 · 分对象</div>
+      <h1>同一件事，<em>两种讲法</em></h1>
+    </div>
+    <div class="note">讲给谁听，决定讲多细、讲多深</div>
+  </div>
+
+  <div class="cards">
+    <section class="card a">
+      <div class="num">01</div>
+      <h2>直属领导</h2>
+      <p class="who">他要确认：这活你干了多少，靠不靠谱</p>
+      <div class="label">关心什么</div>
+      <div class="chips"><span>进度</span><span>风险</span><span>方案</span></div>
+      <div class="label">怎么讲</div>
+      <ul>
+        <li>进度摆清楚，别让他猜</li>
+        <li>风险提前点透，手里有预案</li>
+        <li>方案拍在桌上，请他拍板</li>
+      </ul>
+    </section>
+
+    <section class="card b">
+      <div class="num">02</div>
+      <h2>高层 / 大 VP</h2>
+      <p class="who">他要确认：这件事有多难，值多少钱</p>
+      <div class="label">关心什么</div>
+      <div class="chips"><span>结果</span><span>收益</span><span>战略</span></div>
+      <div class="label">怎么讲</div>
+      <ul>
+        <li>只讲顶层结论</li>
+        <li>技术细节一个字都别念</li>
+        <li>把收益换成钱和时间</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>判断错听众，讲得再细也等于零。<b>给管两千人的 VP 念接口报错，他只会低头回微信。</b></footer>
+</body>
+</html>

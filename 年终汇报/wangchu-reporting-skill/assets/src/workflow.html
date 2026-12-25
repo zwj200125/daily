@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>workflow</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1520px;height:760px;overflow:hidden}
+  body{
+    font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+    background:transparent;color:#1F2A44;-webkit-font-smoothing:antialiased;
+    padding:54px 90px;position:relative;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;background:#F7F4EC;border-radius:28px;z-index:-1;
+  }
+  .kicker{font-size:19px;letter-spacing:6px;color:#B8912E;font-weight:700}
+  h1{font-size:50px;letter-spacing:2px;margin-top:14px}
+  h1 em{font-style:normal;color:#D94F3D}
+  .head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #1F2A44;padding-bottom:16px}
+  .head .note{font-size:22px;color:#6E6A60;padding-bottom:4px}
+
+  .track{position:relative;height:400px;margin:14px 34px 0;display:flex;justify-content:space-between;align-items:center}
+  .line{
+    position:absolute;left:12px;right:12px;top:50%;height:3px;border-radius:2px;
+    background:linear-gradient(90deg,#1F2A44 0%,#4A6FA5 32%,#B8912E 64%,#D94F3D 100%);
+    opacity:.55;
+  }
+  .step{position:relative;width:60px;height:0}
+  .node{
+    position:absolute;left:50%;top:0;transform:translate(-50%,-50%);
+    width:76px;height:76px;border-radius:50%;background:#FBF8F0;border:2.5px solid #1F2A44;
+    display:flex;align-items:center;justify-content:center;font-size:29px;font-weight:700;
+  }
+  .step.last .node{background:#D94F3D;border-color:#D94F3D;color:#fff;box-shadow:0 12px 26px rgba(217,79,61,.35)}
+  .step.first .node{background:#1F2A44;color:#fff}
+  .txt{position:absolute;left:50%;transform:translateX(-50%);width:250px;text-align:center}
+  .txt.up{bottom:62px}
+  .txt.down{top:62px}
+  .t{font-size:27px;font-weight:700;letter-spacing:1px;white-space:nowrap}
+  .h{font-size:18px;color:#7A7364;margin-top:8px;white-space:nowrap}
+  .txt.down .h{margin-top:6px}
+
+  footer{
+    position:absolute;left:0;right:0;bottom:40px;text-align:center;
+    font-size:23px;color:#6E6A60;letter-spacing:1px;
+  }
+  footer b{color:#1F2A44}
+</style>
+</head>
+<body>
+  <div class="head">
+    <div>
+      <div class="kicker">工作流 · 七步</div>
+      <h1>把<em>苦劳</em>，讲成<em>成果</em>与方法论</h1>
+    </div>
+    <div class="note">顺序可跳，逻辑不能乱</div>
+  </div>
+
+  <div class="track">
+    <div class="line"></div>
+
+    <div class="step first">
+      <div class="txt up"><div class="t">收素材</div><div class="h">一次给全，最多追问 3 轮</div></div>
+      <div class="node">1</div>
+    </div>
+
+    <div class="step">
+      <div class="node">2</div>
+      <div class="txt down"><div class="t">定目的</div><div class="h">先回答：这次要拿到什么</div></div>
+    </div>
+
+    <div class="step">
+      <div class="txt up"><div class="t">分对象</div><div class="h">领导看进度，高层看收益</div></div>
+      <div class="node">3</div>
+    </div>
+
+    <div class="step">
+      <div class="node">4</div>
+      <div class="txt down"><div class="t">量化成果</div><div class="h">把形容词换成数字</div></div>
+    </div>
+
+    <div class="step">
+      <div class="txt up"><div class="t">英雄之旅</div><div class="h">背景 · 努力 · 破局 · 超额</div></div>
+      <div class="node">5</div>
+    </div>
+
+    <div class="step">
+      <div class="node">6</div>
+      <div class="txt down"><div class="t">结尾画饼</div><div class="h">峰终定律，把预期拔高</div></div>
+    </div>
+
+    <div class="step last">
+      <div class="txt up"><div class="t">升华方法论</div><div class="h">从干活的人，变成定规则的人</div></div>
+      <div class="node">7</div>
+    </div>
+  </div>
+
+  <footer>与目的无关的内容，<b>全部删掉</b>。按时间罗列全年杂活，那是考勤表。</footer>
+</body>
+</html>

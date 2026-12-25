@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>hero</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1600px;height:600px;overflow:hidden}
+  body{
+    font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+    background:transparent;color:#fff;position:relative;
+    -webkit-font-smoothing:antialiased;
+  }
+  .bg{
+    position:absolute;inset:0;border-radius:28px;
+    background:
+      radial-gradient(760px 460px at 76% 26%,rgba(74,111,165,.42),transparent 60%),
+      radial-gradient(560px 340px at 4% 100%,rgba(217,79,61,.22),transparent 64%),
+      linear-gradient(118deg,#1C2743 0%,#121B2D 54%,#0B1120 100%);
+  }
+  .grid{
+    position:absolute;inset:0;border-radius:28px;
+    background-image:
+      linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(ellipse at 62% 42%,#000 0%,rgba(0,0,0,.5) 58%,transparent 100%);
+  }
+  .wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 104px}
+  .left{width:720px}
+
+  .kicker{
+    display:inline-flex;align-items:center;gap:14px;
+    font-size:21px;letter-spacing:7px;color:#D9B44A;font-weight:700;
+  }
+  .kicker::before{content:"";width:44px;height:2px;background:#D9B44A;display:block}
+
+  h1{
+    margin-top:24px;font-size:120px;line-height:1.02;font-weight:700;letter-spacing:3px;
+    color:#FBFAF6;
+  }
+  h1 .hl{color:#E2604E;position:relative}
+  h1 .hl::after{
+    content:"";position:absolute;left:2px;right:6px;bottom:8px;height:10px;
+    background:rgba(201,162,39,.55);border-radius:4px;
+  }
+  .sub{
+    margin-top:30px;font-size:33px;line-height:1.62;color:#C3CFE2;font-weight:400;letter-spacing:1px;
+  }
+  .chips{display:flex;gap:14px;margin-top:38px}
+  .chips span{
+    font-size:21px;letter-spacing:2px;color:#E8DFC6;
+    border:1px solid rgba(201,162,39,.5);border-radius:999px;padding:9px 22px;
+    background:rgba(201,162,39,.07);
+  }
+
+  .right{position:relative;width:640px;height:520px}
+  .card{
+    position:absolute;left:20px;top:42px;width:600px;
+    background:#F7F4EC;border-radius:16px;transform:rotate(-3deg);
+    box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.14);
+    color:#1F2A44;overflow:hidden;
+  }
+  .bar{
+    height:44px;display:flex;align-items:center;gap:10px;padding:0 24px;
+    border-bottom:1px solid #E4DCC9;background:#F1ECDF;
+  }
+  .dot{width:11px;height:11px;border-radius:50%;background:#CFC6B2}
+  .dot.r{background:#E2604E}.dot.g{background:#D9B44A}.dot.n{background:#4A6FA5}
+  .bar .t{margin-left:10px;font-size:18px;color:#7A7261;letter-spacing:1px}
+  .body{padding:34px 40px 0}
+  .eyebrow{font-size:17px;letter-spacing:4px;color:#8C8473;font-weight:700}
+  .big{margin-top:14px;font-size:50px;font-weight:700;letter-spacing:1px;color:#1F2A44}
+  .big em{font-style:normal;color:#D94F3D;font-size:60px}
+  .line2{margin-top:12px;font-size:20px;color:#5F594C;line-height:1.6}
+  .chart{position:relative;height:120px;margin-top:20px;display:flex;align-items:flex-end;gap:18px}
+  .chart .b{
+    width:66px;border-radius:6px 6px 0 0;
+    background:linear-gradient(180deg,#3B537F,#1F2A44);
+  }
+  .chart .b.hot{background:linear-gradient(180deg,#E86B57,#D94F3D)}
+  .chart svg{position:absolute;inset:0;width:100%;height:100%}
+  .foot{
+    margin:0 40px 24px;padding-top:14px;border-top:1px dashed #D8CFBA;
+    font-size:17px;letter-spacing:3px;color:#8C8473;
+  }
+  .badge{
+    position:absolute;right:0;top:4px;transform:rotate(4deg);z-index:5;
+    background:#D94F3D;color:#fff;font-size:19px;font-weight:700;letter-spacing:2px;
+    padding:10px 18px;border-radius:8px;box-shadow:0 14px 30px rgba(217,79,61,.35);
+  }
+  .hint{
+    position:absolute;left:-6px;bottom:6px;color:#93A2BC;font-size:19px;letter-spacing:2px;
+  }
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<div class="wrap">
+  <div class="left">
+    <div class="kicker">AGENT SKILL · 向上汇报</div>
+    <h1>王处<span class="hl">汇报</span>法</h1>
+    <p class="sub">把零散苦劳，包装成领导听得懂的<br>成果与方法论</p>
+    <div class="chips"><span>述职</span><span>年终总结</span><span>项目复盘</span><span>周报月报</span></div>
+  </div>
+
+  <div class="right">
+    <div class="badge">不是流水账</div>
+    <div class="card">
+      <div class="bar"><i class="dot r"></i><i class="dot g"></i><i class="dot n"></i><span class="t">Q4 述职 · 订单服务重构</span></div>
+      <div class="body">
+        <div class="eyebrow">一句话结论</div>
+        <div class="big">性能提升 <em>90%</em></div>
+        <div class="line2">响应从 2s 降到 100ms，覆盖日均 1200 万次请求</div>
+        <div class="chart">
+          <div class="b" style="height:34%"></div>
+          <div class="b" style="height:47%"></div>
+          <div class="b" style="height:58%"></div>
+          <div class="b" style="height:73%"></div>
+          <div class="b hot" style="height:84%"></div>
+          <svg viewBox="0 0 520 120" preserveAspectRatio="none">
+            <polyline points="33,71 117,55 201,42 285,24 369,6"
+              fill="none" stroke="#D94F3D" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="369" cy="6" r="5.5" fill="#D94F3D"/>
+          </svg>
+        </div>
+      </div>
+      <div class="foot">结论先行 · 数字说话 · 方法论收尾</div>
+    </div>
+    <div class="hint">同一份工作，换一种讲法</div>
+  </div>
+</div>
+</body>
+</html>

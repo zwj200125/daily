@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>quantify</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1120px;height:700px;overflow:hidden}
+  body{
+    font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+    background:transparent;color:#1F2A44;-webkit-font-smoothing:antialiased;
+    padding:50px 64px 0;position:relative;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;background:#F7F4EC;border-radius:28px;z-index:-1;
+  }
+  .kicker{font-size:18px;letter-spacing:6px;color:#B8912E;font-weight:700}
+  h1{font-size:46px;letter-spacing:1px;margin-top:12px}
+  h1 em{font-style:normal;color:#D94F3D}
+  .rule{height:2px;background:#1F2A44;margin-top:16px}
+
+  .row{display:flex;align-items:center;gap:18px;margin-top:44px;height:300px}
+  .panel{
+    flex:1;height:100%;border-radius:16px;padding:28px 30px;position:relative;
+    background:#FFFDF8;border:1px solid #E2D9C6;box-shadow:0 14px 30px rgba(31,42,68,.07);
+  }
+  .panel.bad{background:#F0ECE2;border-style:dashed;border-color:#CFC6B4;box-shadow:none}
+  .tag{
+    display:inline-block;font-size:16px;letter-spacing:4px;font-weight:700;
+    color:#8C8473;border:1px solid #D6CCB8;border-radius:6px;padding:5px 12px;
+  }
+  .panel.good .tag{color:#B23A2B;border-color:#E8B9B0;background:#FBECE8}
+  .old{
+    margin-top:26px;font-size:40px;font-weight:700;color:#9A9282;
+    text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:#D94F3D;
+  }
+  .fades{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .fades span{font-size:19px;color:#A79E8C;background:#E7E1D3;border-radius:6px;padding:6px 12px}
+  .new{margin-top:20px;font-size:44px;font-weight:700;line-height:1.2}
+  .new em{font-style:normal;color:#D94F3D;font-size:54px}
+  .new2{margin-top:12px;font-size:21px;color:#4B5670;line-height:1.65}
+  .cap{position:absolute;left:30px;bottom:22px;font-size:18px;color:#8C8473;letter-spacing:1px}
+  .panel.good .cap{color:#B23A2B}
+  .arrow{width:118px;text-align:center;flex:none}
+  .arrow svg{display:block;margin:0 auto}
+  .arrow div{margin-top:10px;font-size:18px;letter-spacing:4px;color:#B8912E;font-weight:700}
+
+  .formula{
+    margin-top:36px;background:#1F2A44;color:#F7F4EC;border-radius:12px;
+    padding:22px 28px;font-size:25px;letter-spacing:1px;display:flex;align-items:center;gap:16px;
+    box-shadow:0 16px 32px rgba(31,42,68,.22);
+  }
+  .formula b{color:#E9C766}
+  .formula span{color:#A9B7CE;font-size:19px;letter-spacing:0}
+  .tip{margin-top:24px;font-size:20px;color:#6E6A60;letter-spacing:.5px}
+  .tip b{color:#D94F3D}
+</style>
+</head>
+<body>
+  <div class="kicker">STEP 04 · 量化</div>
+  <h1>少讲细节，<em>多讲成果</em></h1>
+  <div class="rule"></div>
+
+  <div class="row">
+    <div class="panel bad">
+      <span class="tag">原句</span>
+      <div class="old">性能大大提高</div>
+      <div class="fades"><span>大幅提升</span><span>显著优化</span><span>效果明显</span><span>全面改善</span></div>
+      <div class="cap">说完，领导没有任何印象</div>
+    </div>
+
+    <div class="arrow">
+      <svg width="96" height="44" viewBox="0 0 96 44">
+        <line x1="4" y1="22" x2="70" y2="22" stroke="#D94F3D" stroke-width="5" stroke-linecap="round"/>
+        <path d="M64 6 L90 22 L64 38 Z" fill="#D94F3D"/>
+      </svg>
+      <div>量化</div>
+    </div>
+
+    <div class="panel good">
+      <span class="tag">改写</span>
+      <div class="new">性能提升 <em>90%</em></div>
+      <div class="new2">响应从 2s 降到 100ms<br>覆盖日均 1200 万次请求，客诉降 3 成</div>
+      <div class="cap">有画面，也有账算</div>
+    </div>
+  </div>
+
+  <div class="formula">
+    动作 <b>+</b> 量化幅度 <b>+</b> 从 A 到 B <b>+</b> 对用户意味着什么
+    <span>　—— 一句话就能复述</span>
+  </div>
+  <div class="tip">没数据就去挖：时间 · 次数 · 金额 · 人数 · 故障率 · 返工轮次；挖不到就写 <b>[待补充：xx]</b>，别编。</div>
+</body>
+</html>

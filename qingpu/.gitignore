@@ -1,0 +1,5 @@
+# 本机部署资料和现场证书不进入版本库。
+/*.local.md
+**/artemis-ca.pem
+**/__pycache__/
+**/logs/

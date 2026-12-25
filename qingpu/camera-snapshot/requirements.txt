@@ -1,0 +1,3 @@
+Pillow>=9.1
+# 海康抓拍、图片下载和 desk 的 ecloud.py 共用 requests。
+requests
