@@ -1,0 +1,7 @@
+Use case: productivity-visual
+Asset type: wide editorial illustration for the top right of a light corporate presentation, to be placed on white.
+Primary request: show reusable software components coming together to form one large energy management dashboard, moving from left to right.
+Scene: a seamless pure white studio canvas. On the left, three separate white glass dashboard modules showing a blue load curve, a small green and blue bar graph and a turbine symbol, slightly offset in space. Thin, precise blue and green data traces connect them to the same modules fitted into a single wide, gently angled industrial display on the right. The display shows an elegant simplified microgrid with a small wind turbine, rooftop solar array and battery cabinet connected to the charts. Preserve the silhouette of the complete display.
+Style: refined high-end three-dimensional product illustration for an engineering annual review, precise edges, satin aluminum and clear acrylic, soft daylight and very subtle contact shadows. Cobalt blue, white and emerald accents. Strong legibility at small scale.
+Composition: landscape with all objects arranged in a single compact horizontal band at mid-height. Leave clean white margins all around, with a little extra white at top and bottom. Pure white corners and edges. No frame around the artwork.
+Constraints: image only. No text or typography anywhere, no letters, numbers, illegible writing, labels, logos, watermarks or people. No surrounding office, decorative floating bubbles, purple lighting or background gradients.
